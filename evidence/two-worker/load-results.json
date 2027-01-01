@@ -1,0 +1,118 @@
+{
+  "baseline_blocking_model": {
+    "users": 50,
+    "success": 50,
+    "failed": 0,
+    "elapsed_s": 0.443,
+    "accepted_per_s": 112.89,
+    "p50_ms": 341.62,
+    "p95_ms": 363.49
+  },
+  "queued_acceptance": {
+    "users": 50,
+    "success": 50,
+    "failed": 0,
+    "elapsed_s": 0.562,
+    "accepted_per_s": 88.92,
+    "p50_ms": 282.7,
+    "p95_ms": 505.97
+  },
+  "workers": 2,
+  "queue_after_burst": {
+    "queued": 44,
+    "running": 2,
+    "succeeded": 4,
+    "failed": 0,
+    "worker_age_seconds": 0.09,
+    "requests_5m": 101,
+    "requests_per_second": 0.337,
+    "error_rate": 0.0,
+    "p95_ms": 152.9,
+    "auth_failures": 0,
+    "rate_limited": 0,
+    "generation_errors": 0,
+    "job_failure_rate": 0.0,
+    "frontend_config_ok": true,
+    "alerts": [
+      {
+        "name": "Frontend configuration failure",
+        "active": false,
+        "action": "Rollback frontend; restore same-origin /api configuration"
+      },
+      {
+        "name": "Queue backlog high",
+        "active": true,
+        "action": "Inspect worker capacity and stalled leases"
+      },
+      {
+        "name": "Worker heartbeat stale",
+        "active": false,
+        "action": "Restart worker and reconcile expired leases"
+      },
+      {
+        "name": "Repeated authorization failures",
+        "active": false,
+        "action": "Inspect request IDs and investigate access attempts"
+      },
+      {
+        "name": "Rate-limit spike",
+        "active": false,
+        "action": "Review source traffic; tune edge controls"
+      },
+      {
+        "name": "Generation error ratio",
+        "active": false,
+        "action": "Investigate generation errors and credit ledger"
+      }
+    ]
+  },
+  "queue_after_drain": {
+    "queued": 0,
+    "running": 0,
+    "succeeded": 50,
+    "failed": 0,
+    "worker_age_seconds": 0.09,
+    "requests_5m": 132,
+    "requests_per_second": 0.44,
+    "error_rate": 0.0,
+    "p95_ms": 151.4,
+    "auth_failures": 0,
+    "rate_limited": 0,
+    "generation_errors": 0,
+    "job_failure_rate": 0.0,
+    "frontend_config_ok": true,
+    "alerts": [
+      {
+        "name": "Frontend configuration failure",
+        "active": false,
+        "action": "Rollback frontend; restore same-origin /api configuration"
+      },
+      {
+        "name": "Queue backlog high",
+        "active": false,
+        "action": "Inspect worker capacity and stalled leases"
+      },
+      {
+        "name": "Worker heartbeat stale",
+        "active": false,
+        "action": "Restart worker and reconcile expired leases"
+      },
+      {
+        "name": "Repeated authorization failures",
+        "active": false,
+        "action": "Inspect request IDs and investigate access attempts"
+      },
+      {
+        "name": "Rate-limit spike",
+        "active": false,
+        "action": "Review source traffic; tune edge controls"
+      },
+      {
+        "name": "Generation error ratio",
+        "active": false,
+        "action": "Investigate generation errors and credit ledger"
+      }
+    ]
+  },
+  "post_burst_drain_seconds": 4.67
+}

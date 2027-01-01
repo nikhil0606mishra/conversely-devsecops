@@ -1,0 +1,59 @@
+INFO:     Started server process [9]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8782 (Press CTRL+C to quit)
+INFO:     127.0.0.1:43756 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43762 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43770 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43780 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43792 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43800 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43804 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43812 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43814 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43822 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43828 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43830 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43836 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43852 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43858 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43866 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43882 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43890 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43894 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43904 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43906 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43922 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43934 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43942 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43950 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43964 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43966 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43968 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43972 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43986 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43990 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43994 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43998 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44004 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44016 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44028 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44038 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44048 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44058 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44072 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44086 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44100 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44106 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44114 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44126 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44128 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44136 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44138 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44152 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44156 - "POST /generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44158 - "POST /generate HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9]

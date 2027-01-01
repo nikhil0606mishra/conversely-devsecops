@@ -1,0 +1,338 @@
+INFO:     Started server process [8]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8781 (Press CTRL+C to quit)
+{"event": "http", "request_id": "af0fc0127779e224", "route": "/health", "status": 200, "duration_ms": 2.3}
+INFO:     127.0.0.1:50742 - "GET /health HTTP/1.1" 200 OK
+{"event": "http", "request_id": "c827319186481acc", "route": "/api/signup", "status": 201, "duration_ms": 95.96}
+INFO:     127.0.0.1:38888 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "183272332a207d47", "route": "/api/signup", "status": 201, "duration_ms": 96.45}
+INFO:     127.0.0.1:38902 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "4d2d3c92eae2afa6", "route": "/api/signup", "status": 201, "duration_ms": 97.19}
+INFO:     127.0.0.1:38910 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "2c84ca5ed887f538", "route": "/api/signup", "status": 201, "duration_ms": 99.31}
+INFO:     127.0.0.1:38988 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "1b0d52bcf91e8dff", "route": "/api/signup", "status": 201, "duration_ms": 100.09}
+INFO:     127.0.0.1:39004 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "a0a95dc76aaa837f", "route": "/api/signup", "status": 201, "duration_ms": 100.53}
+INFO:     127.0.0.1:39076 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "39fb8dd3c9aa5cda", "route": "/api/signup", "status": 201, "duration_ms": 101.44}
+INFO:     127.0.0.1:39038 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "fe2b6d380ee97900", "route": "/api/signup", "status": 201, "duration_ms": 61.9}
+INFO:     127.0.0.1:39124 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "1cdfcf7899248b47", "route": "/api/signup", "status": 201, "duration_ms": 63.23}
+INFO:     127.0.0.1:39174 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "90256eaca480e17c", "route": "/api/signup", "status": 201, "duration_ms": 63.77}
+INFO:     127.0.0.1:39200 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "2525e76457a2aac3", "route": "/api/signup", "status": 201, "duration_ms": 124.79}
+INFO:     127.0.0.1:38972 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "ec8e006b305cb1f8", "route": "/api/signup", "status": 201, "duration_ms": 85.65}
+INFO:     127.0.0.1:39260 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "a43e2bc21b635f22", "route": "/api/signup", "status": 201, "duration_ms": 87.06}
+INFO:     127.0.0.1:39242 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "4d39b26f055c61fd", "route": "/api/signup", "status": 201, "duration_ms": 90.97}
+INFO:     127.0.0.1:39118 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "f930e6e9d19ccc7a", "route": "/api/signup", "status": 201, "duration_ms": 89.56}
+INFO:     127.0.0.1:39268 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "76b3722c9c962be3", "route": "/api/signup", "status": 201, "duration_ms": 131.88}
+INFO:     127.0.0.1:39080 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "0683e9b391a7474c", "route": "/api/signup", "status": 201, "duration_ms": 89.94}
+INFO:     127.0.0.1:39324 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "9682b1f9ae09ce98", "route": "/api/signup", "status": 201, "duration_ms": 93.37}
+INFO:     127.0.0.1:39290 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "84a969da3662bfe2", "route": "/api/signup", "status": 201, "duration_ms": 94.26}
+INFO:     127.0.0.1:39250 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "a69604e38546de31", "route": "/api/signup", "status": 201, "duration_ms": 141.11}
+INFO:     127.0.0.1:38906 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "89b971887e089995", "route": "/api/signup", "status": 201, "duration_ms": 98.35}
+INFO:     127.0.0.1:39198 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "b418c51e8f720da1", "route": "/api/signup", "status": 201, "duration_ms": 142.19}
+INFO:     127.0.0.1:38956 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "43714a9f41c5a68c", "route": "/api/signup", "status": 201, "duration_ms": 100.2}
+INFO:     127.0.0.1:39294 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "f2759c2ec510c86a", "route": "/api/signup", "status": 201, "duration_ms": 101.17}
+INFO:     127.0.0.1:39264 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "518b606c2c128cf5", "route": "/api/signup", "status": 201, "duration_ms": 144.93}
+INFO:     127.0.0.1:39020 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "5eda8ff888a128fb", "route": "/api/signup", "status": 201, "duration_ms": 103.04}
+INFO:     127.0.0.1:39314 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "d5d79fc38f16018f", "route": "/api/signup", "status": 201, "duration_ms": 146.55}
+INFO:     127.0.0.1:39048 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "2f92863bd4a709c4", "route": "/api/signup", "status": 201, "duration_ms": 106.83}
+INFO:     127.0.0.1:39226 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "dbe3fef95b822735", "route": "/api/signup", "status": 201, "duration_ms": 152.9}
+INFO:     127.0.0.1:38900 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "c5993071f9ef8138", "route": "/api/signup", "status": 201, "duration_ms": 150.51}
+INFO:     127.0.0.1:39060 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "3baa692b064452d8", "route": "/api/signup", "status": 201, "duration_ms": 151.4}
+INFO:     127.0.0.1:39028 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "837491551e8093bb", "route": "/api/signup", "status": 201, "duration_ms": 111.41}
+INFO:     127.0.0.1:39246 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "95a5f23d93b4c13e", "route": "/api/signup", "status": 201, "duration_ms": 115.04}
+INFO:     127.0.0.1:39096 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "a00de45a7d764dc9", "route": "/api/signup", "status": 201, "duration_ms": 114.31}
+INFO:     127.0.0.1:39232 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "bb54eb2863a81450", "route": "/api/signup", "status": 201, "duration_ms": 116.49}
+INFO:     127.0.0.1:39130 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "9a8acc8288b7af32", "route": "/api/signup", "status": 201, "duration_ms": 117.53}
+INFO:     127.0.0.1:39144 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "eae7310360a99d91", "route": "/api/signup", "status": 201, "duration_ms": 118.42}
+INFO:     127.0.0.1:39160 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "f39276bf79b90850", "route": "/api/signup", "status": 201, "duration_ms": 166.27}
+INFO:     127.0.0.1:38940 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "a2bc4e6106d0d0cd", "route": "/api/signup", "status": 201, "duration_ms": 123.74}
+INFO:     127.0.0.1:39176 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "be88b96458d38fdc", "route": "/api/signup", "status": 201, "duration_ms": 130.49}
+INFO:     127.0.0.1:39228 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "578604efab4db962", "route": "/api/signup", "status": 201, "duration_ms": 133.76}
+INFO:     127.0.0.1:39208 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "4c281e6ffb139cbc", "route": "/api/signup", "status": 201, "duration_ms": 136.76}
+INFO:     127.0.0.1:39110 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "e801b1061441b638", "route": "/api/signup", "status": 201, "duration_ms": 135.37}
+INFO:     127.0.0.1:39304 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "163fc61a6d934bfa", "route": "/api/signup", "status": 201, "duration_ms": 135.61}
+INFO:     127.0.0.1:39332 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "e8b5e39cec16c5cf", "route": "/api/signup", "status": 201, "duration_ms": 137.95}
+INFO:     127.0.0.1:39276 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "f7f9c55b9be09bf2", "route": "/api/signup", "status": 201, "duration_ms": 141.64}
+INFO:     127.0.0.1:39094 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "4d1e36c59991336d", "route": "/api/signup", "status": 201, "duration_ms": 190.03}
+INFO:     127.0.0.1:38948 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "b227891b042f66eb", "route": "/api/signup", "status": 201, "duration_ms": 156.17}
+INFO:     127.0.0.1:39210 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "2d5b84b07d4a56d3", "route": "/api/signup", "status": 201, "duration_ms": 174.26}
+INFO:     127.0.0.1:39186 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "http", "request_id": "a814d602bc9ebb35", "route": "/api/signup", "status": 201, "duration_ms": 242.94}
+INFO:     127.0.0.1:38924 - "POST /api/signup HTTP/1.1" 201 Created
+{"event": "job_accepted", "request_id": "15f12531ba80dee2", "job_id": "0568644e1d3cafb5554729c40de7fb5e", "new": true}
+{"event": "http", "request_id": "15f12531ba80dee2", "route": "/api/generate", "status": 202, "duration_ms": 6.93}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "61453f8d633f6112", "job_id": "aec997e1d6371b5833eae19b2689aaae", "new": true}
+{"event": "http", "request_id": "61453f8d633f6112", "route": "/api/generate", "status": 202, "duration_ms": 6.96}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "e7c50e98ad57492e", "job_id": "c81e48bfb7661749b0b0131b81437cb0", "new": true}
+{"event": "http", "request_id": "e7c50e98ad57492e", "route": "/api/generate", "status": 202, "duration_ms": 7.79}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "d4bf1c8700d32dae", "job_id": "db5bf7f3c937773401c45ed6e4e7bfdb", "new": true}
+{"event": "http", "request_id": "d4bf1c8700d32dae", "route": "/api/generate", "status": 202, "duration_ms": 13.68}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "712584b6c2cd6380", "job_id": "5a9f4523b7cf66f4307348fd2e43f7df", "new": true}
+{"event": "http", "request_id": "712584b6c2cd6380", "route": "/api/generate", "status": 202, "duration_ms": 18.06}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "1c66c7bef5fc5211", "job_id": "378a03947a42693dc0c798b54fb27620", "new": true}
+{"event": "http", "request_id": "1c66c7bef5fc5211", "route": "/api/generate", "status": 202, "duration_ms": 7.1}
+INFO:     127.0.0.1:39130 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "48377efbff23a95c", "job_id": "b58e368768a71f42ebb060e292ee6012", "new": true}
+{"event": "http", "request_id": "48377efbff23a95c", "route": "/api/generate", "status": 202, "duration_ms": 10.33}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "d73689d9985fcf0c", "job_id": "6dceb2fe9501f0bab133c2d30fd3cc2c", "new": true}
+{"event": "http", "request_id": "d73689d9985fcf0c", "route": "/api/generate", "status": 202, "duration_ms": 8.98}
+INFO:     127.0.0.1:39144 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "4191f914ebf01915", "job_id": "9cd1d239684fb9c9947b49d8642b28fd", "new": true}
+{"event": "http", "request_id": "4191f914ebf01915", "route": "/api/generate", "status": 202, "duration_ms": 9.38}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "7646994c4ee96253", "job_id": "bc5201334c55ab7e838d9175a8112927", "new": true}
+{"event": "http", "request_id": "7646994c4ee96253", "route": "/api/generate", "status": 202, "duration_ms": 9.36}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "188db2c23c0ddf35", "job_id": "628009bea122af97abf9b120eded790e", "new": true}
+{"event": "http", "request_id": "188db2c23c0ddf35", "route": "/api/generate", "status": 202, "duration_ms": 8.49}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "3a1936f587955893", "job_id": "9c51d004f4c7f4d99f1d885a694f7e1b", "new": true}
+{"event": "http", "request_id": "3a1936f587955893", "route": "/api/generate", "status": 202, "duration_ms": 6.6}
+INFO:     127.0.0.1:39130 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "05ab9545f02e7937", "job_id": "a0302631f1aebce75f278b237e458b42", "new": true}
+{"event": "http", "request_id": "05ab9545f02e7937", "route": "/api/generate", "status": 202, "duration_ms": 10.61}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "5607d41deeb1a223", "job_id": "dc6be58d3b548a6ab22ae698d2f7efbb", "new": true}
+{"event": "http", "request_id": "5607d41deeb1a223", "route": "/api/generate", "status": 202, "duration_ms": 5.59}
+INFO:     127.0.0.1:39144 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "27cd7d50f3960dc5", "job_id": "5ae5f1021f2fa095a593df9a7e016032", "new": true}
+{"event": "http", "request_id": "27cd7d50f3960dc5", "route": "/api/generate", "status": 202, "duration_ms": 7.58}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "a564846f21140dd2", "job_id": "99daba34f7da462f653b867ad7bd2bcf", "new": true}
+{"event": "http", "request_id": "a564846f21140dd2", "route": "/api/generate", "status": 202, "duration_ms": 9.48}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "4af75d22a4b5dba5", "job_id": "4538730c1c7a208b2e8df8f075988da4", "new": true}
+{"event": "http", "request_id": "4af75d22a4b5dba5", "route": "/api/generate", "status": 202, "duration_ms": 10.16}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "301baddebba1dcdd", "job_id": "4e82c3130170fe831b6d06d8fbf6f389", "new": true}
+{"event": "http", "request_id": "301baddebba1dcdd", "route": "/api/generate", "status": 202, "duration_ms": 9.54}
+INFO:     127.0.0.1:39130 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "e0e8399f93f0a6d8", "job_id": "ce1341575ad5c6c42831e08ebde242db", "new": true}
+{"event": "http", "request_id": "e0e8399f93f0a6d8", "route": "/api/generate", "status": 202, "duration_ms": 6.7}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "590c42acdf03603c", "job_id": "78c041f698dd0832f6776739e8025b3b", "new": true}
+{"event": "http", "request_id": "590c42acdf03603c", "route": "/api/generate", "status": 202, "duration_ms": 5.55}
+INFO:     127.0.0.1:39144 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "93472c20aac02ae2", "job_id": "fbe2effc1057c0e24f6a63a1f24747a2", "new": true}
+{"event": "http", "request_id": "93472c20aac02ae2", "route": "/api/generate", "status": 202, "duration_ms": 5.2}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "0acc34403f5613cb", "job_id": "7341cdbd183a26da0df4ae5d4b0dc293", "new": true}
+{"event": "http", "request_id": "0acc34403f5613cb", "route": "/api/generate", "status": 202, "duration_ms": 7.48}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "795e29529d5902b4", "job_id": "6f2e09705168f13699ae8e97eb715604", "new": true}
+{"event": "http", "request_id": "795e29529d5902b4", "route": "/api/generate", "status": 202, "duration_ms": 9.21}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "3d3467710195bca6", "job_id": "e3c950ebf8b58a78bc3a3094ea372fa6", "new": true}
+{"event": "http", "request_id": "3d3467710195bca6", "route": "/api/generate", "status": 202, "duration_ms": 6.33}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "e9ba0ad91874a17f", "job_id": "51663f3c4f95bfc27d9de0b9efc6c7b0", "new": true}
+{"event": "http", "request_id": "e9ba0ad91874a17f", "route": "/api/generate", "status": 202, "duration_ms": 7.42}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "6fdc42ffb1a37645", "job_id": "bac86f10b14d91d618a14cb08dbd2a76", "new": true}
+{"event": "http", "request_id": "6fdc42ffb1a37645", "route": "/api/generate", "status": 202, "duration_ms": 6.6}
+INFO:     127.0.0.1:39130 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "e2fec895b2874ac3", "job_id": "4a09f23f32806c33e0a7bbacde35690d", "new": true}
+{"event": "http", "request_id": "e2fec895b2874ac3", "route": "/api/generate", "status": 202, "duration_ms": 6.12}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "152dbd5a6f9d4993", "job_id": "f2887ee94709063b1358f6b9ac86c9f5", "new": true}
+{"event": "http", "request_id": "152dbd5a6f9d4993", "route": "/api/generate", "status": 202, "duration_ms": 7.13}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "6a5c8706452454b4", "job_id": "91a4b95fc373db319cffb383a8ae36bb", "new": true}
+{"event": "http", "request_id": "6a5c8706452454b4", "route": "/api/generate", "status": 202, "duration_ms": 7.65}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "11dc8cc37bffd348", "job_id": "3e4c63a78c09c394884be6258282ad18", "new": true}
+{"event": "http", "request_id": "11dc8cc37bffd348", "route": "/api/generate", "status": 202, "duration_ms": 6.59}
+INFO:     127.0.0.1:39144 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "53a25213f2fcf5bd", "job_id": "83b40ce0be662bf761fc1f978ce99376", "new": true}
+{"event": "http", "request_id": "53a25213f2fcf5bd", "route": "/api/generate", "status": 202, "duration_ms": 5.35}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "bb433e9f03e3f3de", "job_id": "c1a7f9310bd1ff3e9d81af89f2572010", "new": true}
+{"event": "http", "request_id": "bb433e9f03e3f3de", "route": "/api/generate", "status": 202, "duration_ms": 10.07}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "abbb7a0e3cdb8019", "job_id": "885caa1007b7fd89fd8e9476cf3a1e58", "new": true}
+{"event": "http", "request_id": "abbb7a0e3cdb8019", "route": "/api/generate", "status": 202, "duration_ms": 9.97}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "e17b3c6b17752ac9", "job_id": "7edd0e20e8015005c2f998eae95fff6f", "new": true}
+{"event": "http", "request_id": "e17b3c6b17752ac9", "route": "/api/generate", "status": 202, "duration_ms": 6.72}
+INFO:     127.0.0.1:39130 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "54524adc475622a4", "job_id": "802b3152a84f6423f7e9c6521ccf2af9", "new": true}
+{"event": "http", "request_id": "54524adc475622a4", "route": "/api/generate", "status": 202, "duration_ms": 4.85}
+INFO:     127.0.0.1:39144 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "1eb23e842ef642e6", "job_id": "d659c829a96219c3f860509d1b2490ec", "new": true}
+{"event": "http", "request_id": "1eb23e842ef642e6", "route": "/api/generate", "status": 202, "duration_ms": 14.67}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "285d7a944e27aa35", "job_id": "6ea4fbc0a4e7a2e31e32e108103f4a91", "new": true}
+{"event": "http", "request_id": "285d7a944e27aa35", "route": "/api/generate", "status": 202, "duration_ms": 15.59}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "7940e914b017738b", "job_id": "d8fdddbc1bd26fb3921ee83c99935215", "new": true}
+{"event": "http", "request_id": "7940e914b017738b", "route": "/api/generate", "status": 202, "duration_ms": 6.38}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "39d4d34233e912cc", "job_id": "4cbc7a3008d97619684629a607815a08", "new": true}
+{"event": "http", "request_id": "39d4d34233e912cc", "route": "/api/generate", "status": 202, "duration_ms": 4.25}
+INFO:     127.0.0.1:39130 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "0c25e3fd59efdfac", "job_id": "6edee733312ed0ef7a92e3f1708f2a7a", "new": true}
+{"event": "http", "request_id": "0c25e3fd59efdfac", "route": "/api/generate", "status": 202, "duration_ms": 5.27}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "3bcdf1123c81b753", "job_id": "f1ec658178795d9d64db560e8f7c60bf", "new": true}
+{"event": "http", "request_id": "3bcdf1123c81b753", "route": "/api/generate", "status": 202, "duration_ms": 13.46}
+INFO:     127.0.0.1:39144 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "962db2a52f94940b", "job_id": "13271eeea5909da9d9cb9a1d84e4383b", "new": true}
+{"event": "http", "request_id": "962db2a52f94940b", "route": "/api/generate", "status": 202, "duration_ms": 10.93}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "659bffe4a56269ac", "job_id": "2b5a7d47e080d002f7b61e98caa2e568", "new": true}
+{"event": "http", "request_id": "659bffe4a56269ac", "route": "/api/generate", "status": 202, "duration_ms": 11.68}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "a6d7703936e600a0", "job_id": "01c19cf564ed2c6216e8a737cebe65e2", "new": true}
+{"event": "http", "request_id": "a6d7703936e600a0", "route": "/api/generate", "status": 202, "duration_ms": 10.99}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "b0ec7c57b56d5fd8", "job_id": "e38d06c1f2c6b52153d6bd326352a404", "new": true}
+{"event": "http", "request_id": "b0ec7c57b56d5fd8", "route": "/api/generate", "status": 202, "duration_ms": 9.48}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "afdcbe4b4010a3c0", "job_id": "94841131933fd84bc2283b33a72b3e66", "new": true}
+{"event": "http", "request_id": "afdcbe4b4010a3c0", "route": "/api/generate", "status": 202, "duration_ms": 5.66}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "a2350ff99dbdcd38", "job_id": "90856be8141632468885c9212438e02a", "new": true}
+{"event": "http", "request_id": "a2350ff99dbdcd38", "route": "/api/generate", "status": 202, "duration_ms": 3.57}
+INFO:     127.0.0.1:39110 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "3852723c85a72cec", "job_id": "641af63213709bb5acb94f8e16a1fc4b", "new": true}
+{"event": "http", "request_id": "3852723c85a72cec", "route": "/api/generate", "status": 202, "duration_ms": 3.11}
+INFO:     127.0.0.1:39118 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "c0b14f48301d960d", "job_id": "2f0ef927603b39da75fe07d836c6821e", "new": true}
+{"event": "http", "request_id": "c0b14f48301d960d", "route": "/api/generate", "status": 202, "duration_ms": 2.99}
+INFO:     127.0.0.1:39124 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "job_accepted", "request_id": "bf4f2eae0e99f758", "job_id": "8ea29e476bb20389f5bede0ad56af35d", "new": true}
+{"event": "http", "request_id": "bf4f2eae0e99f758", "route": "/api/generate", "status": 202, "duration_ms": 1.67}
+INFO:     127.0.0.1:39096 - "POST /api/generate HTTP/1.1" 202 Accepted
+{"event": "http", "request_id": "f347cd7192305c42", "route": "/api/ops", "status": 200, "duration_ms": 2.03}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "d03cd11bb24963a8", "route": "/api/ops", "status": 200, "duration_ms": 1.54}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "8d0643f201fe9261", "route": "/api/ops", "status": 200, "duration_ms": 2.59}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "70478c6ec8e8fc69", "route": "/api/ops", "status": 200, "duration_ms": 1.41}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "2985ce4651e18e43", "route": "/api/ops", "status": 200, "duration_ms": 2.63}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "a6827d01a9d91ff3", "route": "/api/ops", "status": 200, "duration_ms": 2.8}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "a8e0de04b42a7742", "route": "/api/ops", "status": 200, "duration_ms": 1.34}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "11f8f5f3f1814046", "route": "/api/ops", "status": 200, "duration_ms": 5.67}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "5b726339c765a863", "route": "/api/ops", "status": 200, "duration_ms": 2.01}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "8bfde7b580b58b50", "route": "/api/ops", "status": 200, "duration_ms": 1.58}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "a8397ea6a76c6398", "route": "/api/ops", "status": 200, "duration_ms": 1.71}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "0ce0cc9763258cb2", "route": "/api/ops", "status": 200, "duration_ms": 2.08}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "677631dec602c585", "route": "/api/ops", "status": 200, "duration_ms": 2.23}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "2802a422b099ff2c", "route": "/api/ops", "status": 200, "duration_ms": 1.66}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "38682e5835dee74e", "route": "/api/ops", "status": 200, "duration_ms": 1.34}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "4f02ff4095fb5028", "route": "/api/ops", "status": 200, "duration_ms": 3.55}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "5c11b556538d0808", "route": "/api/ops", "status": 200, "duration_ms": 2.85}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "b8a934547803509b", "route": "/api/ops", "status": 200, "duration_ms": 1.31}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "78c63523aa8d85e9", "route": "/api/ops", "status": 200, "duration_ms": 1.61}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "f05ea4ede46bc7f7", "route": "/api/ops", "status": 200, "duration_ms": 1.51}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "4259a296c7ddc676", "route": "/api/ops", "status": 200, "duration_ms": 2.02}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "bb3887ffaf4e5709", "route": "/api/ops", "status": 200, "duration_ms": 1.3}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "39a6e2965d24406e", "route": "/api/ops", "status": 200, "duration_ms": 1.41}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "a466f2e7d0fc41b9", "route": "/api/ops", "status": 200, "duration_ms": 1.28}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "803a450ecdabc6da", "route": "/api/ops", "status": 200, "duration_ms": 1.56}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "72b11c7b410d0753", "route": "/api/ops", "status": 200, "duration_ms": 1.29}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "f78403511140d58a", "route": "/api/ops", "status": 200, "duration_ms": 1.24}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "a8439aa040041c5a", "route": "/api/ops", "status": 200, "duration_ms": 1.55}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "1feacf1e3ad2ef80", "route": "/api/ops", "status": 200, "duration_ms": 3.1}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "7b2e592c10b1362d", "route": "/api/ops", "status": 200, "duration_ms": 1.45}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "32c2c828bc518245", "route": "/api/ops", "status": 200, "duration_ms": 2.71}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "3e41f0d96350398a", "route": "/api/ops", "status": 200, "duration_ms": 2.83}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+{"event": "http", "request_id": "2b575aaefa422589", "route": "/api/me", "status": 401, "duration_ms": 1.0}
+INFO:     127.0.0.1:50742 - "GET /api/me HTTP/1.1" 401 Unauthorized
+{"event": "http", "request_id": "4ca7a81ee76536ad", "route": "/api/me", "status": 401, "duration_ms": 0.67}
+INFO:     127.0.0.1:50742 - "GET /api/me HTTP/1.1" 401 Unauthorized
+{"event": "http", "request_id": "66500aa7c4d21610", "route": "/api/me", "status": 401, "duration_ms": 0.88}
+INFO:     127.0.0.1:50742 - "GET /api/me HTTP/1.1" 401 Unauthorized
+{"event": "http", "request_id": "f19e999f3beb02ab", "route": "/api/me", "status": 401, "duration_ms": 0.63}
+INFO:     127.0.0.1:50742 - "GET /api/me HTTP/1.1" 401 Unauthorized
+{"event": "http", "request_id": "d1d37a6e5267cb16", "route": "/api/me", "status": 401, "duration_ms": 0.76}
+INFO:     127.0.0.1:50742 - "GET /api/me HTTP/1.1" 401 Unauthorized
+{"event": "http", "request_id": "929b28106cea668b", "route": "/api/me", "status": 401, "duration_ms": 0.36}
+INFO:     127.0.0.1:50742 - "GET /api/me HTTP/1.1" 401 Unauthorized
+{"event": "http", "request_id": "25341b447146d6a2", "route": "/api/ops", "status": 200, "duration_ms": 1.25}
+INFO:     127.0.0.1:50742 - "GET /api/ops HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8]

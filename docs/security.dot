@@ -1,0 +1,9 @@
+digraph trust {
+ graph [rankdir=LR,bgcolor="#f4f7fb",pad=.25,label="Trust boundaries and security evidence",labelloc=t,fontsize=20];
+ node [shape=box,style="rounded,filled",color="#506f83",fontname="Arial"];
+ subgraph cluster_public {label="Untrusted public";browser [fillcolor="#ffdcd5",label="Browser / automated client"]; }
+ subgraph cluster_edge {label="Edge";edge_proxy [fillcolor="#e4f2f3",label="Rate limit + size cap\n429 evidence"]; }
+ subgraph cluster_private {label="Private service boundary";api [fillcolor="#dceaf4",label="API\nBearer + owner check\n401 / 404 evidence"]; worker [fillcolor="#dceaf4",label="Worker\nlease token"]; db [fillcolor="#dceaf4",label="SQLite private volume\nUNIQUE + transaction"]; }
+ subgraph cluster_ops {label="Operator only";monitor [fillcolor="#f6e8c8",label="Ops token\n403 + alert evidence"]; }
+ browser->edge_proxy->api->db; worker->db; api->monitor;
+}

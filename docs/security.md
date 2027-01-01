@@ -1,0 +1,20 @@
+# Security review and safe testing
+
+All testing targets only our synthetic application, local loopback, isolated SQLite and synthetic test accounts; never the employer or any third party. Token authentication uses 256-bit random bearer values, SHA-256 hashes at rest, and ownership checks for each job. TLS is a deployment prerequisite; the demo binds to loopback. No production video/AI workflow or secret is shipped. Frontend code and public API are inherently inspectable; minification or WAF cannot eliminate copying. Keep valuable business logic server-side and only return necessary data. An authorized user may still record the results they are allowed to see.
+
+| Severity | Asset / threat | Evidence and impact | Fix / owner | Retest |
+|---|---|---|---|---|
+| High | Job IDOR | Isolated pre-fix test query returns an ID solely by primary key; would reveal another user's job | SQL predicate `user_id AND id`; backend | Foreign token receives 404, owner 200, no token 401; test_object_level_authorization passed |
+| High | Duplicate job debit | repeated idempotency key could create another reservation; concurrency risk | UNIQUE(user_id, idem) and transaction; backend | same ID, reserve once, completion twice leaves balance 99; passed |
+| Medium | Automated bulk reads | isolated test requests exceed threshold | per-account limit; optional nginx edge rate/body limits; platform | 12 requests at 5/min: 5 accepted, 7 HTTP 429, alert active; passed |
+| High | Ops access | authenticated normal user trying protected operations | separate ops token and nginx denying ops paths; platform | 403 for regular account; passed; edge config not executed |
+| Medium | Stuck worker | expired lease could leave credit reserved | lease requeue, max retries, conditional completion; backend | old lease rejected, new worker success deducts once; passed |
+| Medium | Bad frontend API base | wrong localhost target yields failures not seen by backend | config alert and same-origin routes; SRE | injected wrong config triggers alert; screenshot/JSON when available |
+| Medium | Database file compromise | local SQLite shared volume readable by app and worker; OS trust boundary | private volume, 0600 file, nonroot UID, parameterized SQL; platform | ownership and ledger tests pass; no Postgres RLS, OS isolation not tested in containers |
+| Medium | Dependency/container vulnerabilities | dependencies can contain CVEs | CI pip-audit, gitleaks, Trivy high/critical gate; platform | configured, not executed in restricted runtime; **unverified** |
+
+### Attack surface
+Public routes: /, /style.css, /studio.js, /api/config, /api/signup. Authenticated: /api/me, /api/generate, /api/jobs/{id}. Ops only: /api/ops; dashboard /ops and /ops.js denied through edge. Roles: anonymous, synthetic account, ops token. DB has only user hashes, reservations, prompts (synthetic), job status, lease and heartbeat. No object storage or third-party API. Browser bundles contain only routes/display logic; review via source and network; no credential or proprietary prompt embedded. Public API base is configuration, not a secret. Tests use controlled rates against the owned demo; cannot prove bot identity, distributed abuse prevention or real-world protection. Nginx rate limit/body cap is a small equivalent edge control, not a managed WAF or bot challenge. A real deployment would add TLS, authenticated users, session revocation, bot rules with tuning, tenant RLS in Postgres, private object storage and signed access, monitoring retention and a human investigation procedure.
+
+## Incident response
+Triage alert and link request/job IDs; classify and timebox. Contain by disabling generation or limiting abusive tokens, revoke credentials where appropriate. Preserve logs and ledger read-only copies, with timestamps and hashes. Remediate in code/config, run ownership and idempotency tests before redeployment. Restore gradually, compare ledger and job state, monitor rates and document communications. Rotate exposed secrets if applicable. Never delete evidence or run destructive tests on real systems.

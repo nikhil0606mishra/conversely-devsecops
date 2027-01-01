@@ -1,0 +1,12 @@
+digraph system {
+ graph [rankdir=LR,bgcolor="#f4f7fb",pad=.25,label="Synthetic video studio — production architecture",labelloc=t,fontsize=20];
+ node [shape=box,style="rounded,filled",fillcolor="#e5edf7",color="#57708e",fontname="Arial"];
+ browser [label="Browser\nSynthetic user"];
+ edge_proxy [label="Nginx edge_proxy\nrate / body limits"];
+ api [label="FastAPI\nauth, validation, ownership"];
+ queue [label="SQLite durable queue\ntransactional credit ledger"];
+ worker [label="Separate worker\nlease, retry, heartbeat"];
+ ops [label="Protected ops API\nrequest/job metrics"];
+ monitor [label="Monitor + dashboard\n15s poll / alerts"];
+ browser->edge_proxy->api->queue; worker->queue [label="claim / finish"]; api->ops; queue->ops; ops->monitor;
+}
